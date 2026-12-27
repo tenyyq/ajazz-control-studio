@@ -4,7 +4,7 @@ Independent Windows keyboard configuration software for AJAZZ keyboards. The dev
 
 **Download** the latest Windows x64 installer or portable executable from [Releases](https://github.com/tenyyq/ajazz-control-studio/releases/latest).
 
-![Device center](AJAZZ-Studio-1.6-Devices.png)
+![Device center](AJAZZ-Studio-1.6.1-Devices.png)
 
 ## What it does
 
@@ -17,7 +17,7 @@ Independent Windows keyboard configuration software for AJAZZ keyboards. The dev
 
 ## Compatibility
 
-Version 1.6 provides hardware Fn editing for the AK680 V2 identified as 0C45:80BC. Other detected keyboards are available for diagnostics. Detection alone does not imply configuration support. Hardware RGB writing and firmware updates are unavailable. The AK680 80C1 entry is a candidate for future verification.
+Version 1.6.1 provides hardware Fn editing for the AK680 V2 identified as 0C45:80BC. Other detected keyboards are available for diagnostics. Detection alone does not imply configuration support. Hardware RGB writing and firmware updates are unavailable. The AK680 80C1 entry is a candidate for future verification.
 
 The RGB editor currently provides a software preview. Software remapping and macros require Studio to remain running. Supported physical Fn assignments are written to keyboard memory after confirmation.
 
